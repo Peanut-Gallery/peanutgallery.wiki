@@ -8,6 +8,7 @@ __Update! The site may no longer be active after a certain time. We apologize fo
 * [User Guide](#user-guide)
 * [Developer Guide](#developer-guide)
 * [Quality Assurance](#quality-assurance)
+* [Release Versions](#release-versions)
 
 ## The Site:
 
@@ -124,3 +125,8 @@ It’s significantly easier to do development with ESLint integrated directly in
 Information that is collected will be hosted in a database in MongoDB. In addition, for any sensitive information that is collected, we will strive to protect their data to the best of our ability by maintaining a dynamic analysis of our program and database. If there is a data breach of any kind, we will be sure to notify the users affected of the breach and direct users to change their passwords.
 
 The use of this application demands that racial, sexual, or any inappropriate slurs will not be tolerated, and users will be banned for illegal/inappropriate behavior.
+
+## Release Versions
+### v1.0
+
+Our initial release version: https://github.com/Peanut-Gallery/peanutgallery/releases/tag/v1.0
